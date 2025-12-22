@@ -336,19 +336,7 @@ a {
 }
 
 /* Responsive grid optimizations */
-@media (max-width: 768px) {
-  .grid.md\\:grid-cols-2 {
-    gap: 24px;
-  }
 
-  .grid.md\\:grid-cols-3 {
-    gap: 24px;
-  }
-
-  .grid.md\\:grid-cols-4 {
-    gap: 16px;
-  }
-}
 /* Utility for better spacing */
 .space-x-4 > * + * {
   margin-left: 16px;
