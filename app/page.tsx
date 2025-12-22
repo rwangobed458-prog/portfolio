@@ -17,11 +17,9 @@ import {
   SiNextdotjs,
   SiTypescript,
   SiTailwindcss,
-  SiReactnative,
   SiExpo,
   SiGit,
   SiAxios,
-  SiGsap,
   SiWebpack,
   SiVite,
   SiJest,
@@ -30,7 +28,6 @@ import {
   SiPostman,
   SiDocker,
   SiRedux,
-  SiZustand,
 } from 'react-icons/si';
 import {
   IoSettings,
@@ -154,7 +151,7 @@ export default function Portfolio() {
     { name: 'Postman', icon: FaCode, color: '#FF6C37' },
     { name: 'Docker', icon: FaCode, color: '#2496ED' },
     { name: 'Redux', icon: SiRedux, color: '#764ABC' },
-    { name: 'Zustand', icon: SiZustand, color: '#393E46' }
+    { name: 'Zustand', color: '#393E46' }
   ];
 
   const testimonials = [
@@ -330,7 +327,6 @@ export default function Portfolio() {
                   </div>
                   <div className="flex items-center gap-3 animate-fade-in-up" style={{ animationDelay: '0.3s' }}>
                     <div className="flex-shrink-0">
-                      <SiReactnative className="text-3xl text-cyan-500" />
                     </div>
                     <span className="text-gray-700 font-semibold">React Native</span>
                   </div>
@@ -452,7 +448,7 @@ export default function Portfolio() {
             <h3 className="text-white font-bold text-lg mb-12 text-center">Featured Technologies</h3>
             <div className="flex flex-wrap justify-center gap-12 mb-20">
               {[
-                { name: 'React Native', icon: SiReactnative },
+                { name: 'React Native', icon: FaReact},
                 { name: 'Expo', icon: SiExpo },
                 { name: 'Git', icon: FaGithub },
                 { name: 'Axios', icon: SiAxios }
