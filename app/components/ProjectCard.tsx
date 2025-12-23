@@ -30,7 +30,7 @@ export default function ProjectCard({ id, title, description, problem, tags, lin
 
         <div className="bg-cyan-50 rounded-lg p-5 mb-10 border-l-4 border-cyan-500">
           <p className="text-gray-700 font-semibold text-sm leading-relaxed">
-            <span className="text-cyan-600">✓ Problem Solved:</span> {project.problem}
+            <span className="text-cyan-600">✓ Problem Solved:</span> {problem}
           </p>
         </div>
 
